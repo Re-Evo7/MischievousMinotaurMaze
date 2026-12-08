@@ -1,7 +1,5 @@
 # Mischievous Minotaur Maze
 
-Zayan Khan
-
 An OpenGL (C++) world: a randomly generated 10x10 maze on a floating island,
 with a walking explorer (Stella) animated through a bone hierarchy.
 
