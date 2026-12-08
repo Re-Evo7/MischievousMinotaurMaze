@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\zayan\Downloads\OpenGLProject\build\_deps\stb-subbuild\CMakeFiles\7e37575948fc00da888036af8a2a7cee\stb-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zayan\Downloads\OpenGLProject\build\_deps\stb-subbuild\CMakeFiles\7e37575948fc00da888036af8a2a7cee\stb-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zayan\Downloads\OpenGLProject\build\_deps\stb-subbuild\CMakeFiles\7e37575948fc00da888036af8a2a7cee\stb-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zayan\Downloads\OpenGLProject\build\_deps\stb-subbuild\CMakeFiles\7e37575948fc00da888036af8a2a7cee\stb-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zayan\Downloads\OpenGLProject\build\_deps\stb-subbuild\CMakeFiles\7e37575948fc00da888036af8a2a7cee\stb-populate-copyfile.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zayan\Downloads\OpenGLProject\build\_deps\stb-subbuild\CMakeFiles\7e37575948fc00da888036af8a2a7cee\stb-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zayan\Downloads\OpenGLProject\build\_deps\stb-subbuild\CMakeFiles\7e37575948fc00da888036af8a2a7cee\stb-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zayan\Downloads\OpenGLProject\build\_deps\stb-subbuild\CMakeFiles\7e37575948fc00da888036af8a2a7cee\stb-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zayan\Downloads\OpenGLProject\build\_deps\stb-subbuild\CMakeFiles\7e37575948fc00da888036af8a2a7cee\stb-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zayan\Downloads\OpenGLProject\build\_deps\stb-subbuild\CMakeFiles\b595d11aedb454c81761512f2a731b46\stb-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zayan\Downloads\OpenGLProject\build\_deps\stb-subbuild\CMakeFiles\426a11c71bf59422947b3fd19987ecef\stb-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zayan\Downloads\OpenGLProject\build\_deps\stb-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\zayan\Downloads\OpenGLProject\build\_deps\stb-subbuild\CMakeFiles\stb-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{A3FB6847-DB62-3B39-95C7-53887A047AD1}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

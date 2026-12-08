@@ -1,0 +1,15 @@
+# Target labels
+ stb-populate
+# Source files and their labels
+C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/CMakeFiles/stb-populate
+C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/CMakeFiles/426a11c71bf59422947b3fd19987ecef/stb-populate.rule
+C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/CMakeFiles/b595d11aedb454c81761512f2a731b46/stb-populate-complete.rule
+C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/CMakeFiles/7e37575948fc00da888036af8a2a7cee/stb-populate-build.rule
+C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/CMakeFiles/7e37575948fc00da888036af8a2a7cee/stb-populate-configure.rule
+C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/CMakeFiles/7e37575948fc00da888036af8a2a7cee/stb-populate-copyfile.rule
+C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/CMakeFiles/7e37575948fc00da888036af8a2a7cee/stb-populate-download.rule
+C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/CMakeFiles/7e37575948fc00da888036af8a2a7cee/stb-populate-install.rule
+C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/CMakeFiles/7e37575948fc00da888036af8a2a7cee/stb-populate-mkdir.rule
+C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/CMakeFiles/7e37575948fc00da888036af8a2a7cee/stb-populate-patch.rule
+C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/CMakeFiles/7e37575948fc00da888036af8a2a7cee/stb-populate-test.rule
+C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/CMakeFiles/7e37575948fc00da888036af8a2a7cee/stb-populate-update.rule

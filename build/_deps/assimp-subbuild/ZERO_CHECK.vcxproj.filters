@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\zayan\Downloads\OpenGLProject\build\_deps\assimp-subbuild\CMakeFiles\777b3e26e16b6492170348636f46febc\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{2B757C8C-1D3C-32D8-9499-AAC4CF8428CA}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

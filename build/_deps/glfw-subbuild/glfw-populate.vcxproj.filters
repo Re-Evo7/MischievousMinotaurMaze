@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\zayan\Downloads\OpenGLProject\build\_deps\glfw-subbuild\CMakeFiles\e4a0b4178cd01608a044a99af978e81d\glfw-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zayan\Downloads\OpenGLProject\build\_deps\glfw-subbuild\CMakeFiles\e4a0b4178cd01608a044a99af978e81d\glfw-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zayan\Downloads\OpenGLProject\build\_deps\glfw-subbuild\CMakeFiles\e4a0b4178cd01608a044a99af978e81d\glfw-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zayan\Downloads\OpenGLProject\build\_deps\glfw-subbuild\CMakeFiles\e4a0b4178cd01608a044a99af978e81d\glfw-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zayan\Downloads\OpenGLProject\build\_deps\glfw-subbuild\CMakeFiles\e4a0b4178cd01608a044a99af978e81d\glfw-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zayan\Downloads\OpenGLProject\build\_deps\glfw-subbuild\CMakeFiles\e4a0b4178cd01608a044a99af978e81d\glfw-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zayan\Downloads\OpenGLProject\build\_deps\glfw-subbuild\CMakeFiles\e4a0b4178cd01608a044a99af978e81d\glfw-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zayan\Downloads\OpenGLProject\build\_deps\glfw-subbuild\CMakeFiles\e4a0b4178cd01608a044a99af978e81d\glfw-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zayan\Downloads\OpenGLProject\build\_deps\glfw-subbuild\CMakeFiles\3c1f7b978d35ab0b9daaa67ec8073411\glfw-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zayan\Downloads\OpenGLProject\build\_deps\glfw-subbuild\CMakeFiles\4db476602c0ea089b3f63d832d9d3ed6\glfw-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zayan\Downloads\OpenGLProject\build\_deps\glfw-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\zayan\Downloads\OpenGLProject\build\_deps\glfw-subbuild\CMakeFiles\glfw-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{64E444EA-D356-370C-807B-3D1FD2808E8C}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

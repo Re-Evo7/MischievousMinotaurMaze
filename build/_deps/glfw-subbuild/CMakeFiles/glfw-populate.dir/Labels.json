@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/zayan/Downloads/OpenGLProject/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate"
+		},
+		{
+			"file" : "C:/Users/zayan/Downloads/OpenGLProject/build/_deps/glfw-subbuild/CMakeFiles/4db476602c0ea089b3f63d832d9d3ed6/glfw-populate.rule"
+		},
+		{
+			"file" : "C:/Users/zayan/Downloads/OpenGLProject/build/_deps/glfw-subbuild/CMakeFiles/3c1f7b978d35ab0b9daaa67ec8073411/glfw-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/zayan/Downloads/OpenGLProject/build/_deps/glfw-subbuild/CMakeFiles/e4a0b4178cd01608a044a99af978e81d/glfw-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/zayan/Downloads/OpenGLProject/build/_deps/glfw-subbuild/CMakeFiles/e4a0b4178cd01608a044a99af978e81d/glfw-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/zayan/Downloads/OpenGLProject/build/_deps/glfw-subbuild/CMakeFiles/e4a0b4178cd01608a044a99af978e81d/glfw-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/zayan/Downloads/OpenGLProject/build/_deps/glfw-subbuild/CMakeFiles/e4a0b4178cd01608a044a99af978e81d/glfw-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/zayan/Downloads/OpenGLProject/build/_deps/glfw-subbuild/CMakeFiles/e4a0b4178cd01608a044a99af978e81d/glfw-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/zayan/Downloads/OpenGLProject/build/_deps/glfw-subbuild/CMakeFiles/e4a0b4178cd01608a044a99af978e81d/glfw-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/zayan/Downloads/OpenGLProject/build/_deps/glfw-subbuild/CMakeFiles/e4a0b4178cd01608a044a99af978e81d/glfw-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/zayan/Downloads/OpenGLProject/build/_deps/glfw-subbuild/CMakeFiles/e4a0b4178cd01608a044a99af978e81d/glfw-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"glfw-populate"
+		],
+		"name" : "glfw-populate"
+	}
+}

@@ -1,0 +1,10 @@
+^C:\USERS\ZAYAN\DOWNLOADS\OPENGLPROJECT\BUILD\_DEPS\STB-SUBBUILD\CMAKEFILES\426A11C71BF59422947B3FD19987ECEF\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild -BC:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/stb-populate.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\zayan\Downloads\OpenGLProject\build\CMakeFiles\357d60f94e6e096388895b9bf9f8e165\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{566C1B51-23DA-3E54-BFAD-9320C9C82B39}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

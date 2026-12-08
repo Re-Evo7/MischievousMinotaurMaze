@@ -1,0 +1,150 @@
+^C:\USERS\ZAYAN\DOWNLOADS\OPENGLPROJECT\BUILD\_DEPS\ASSIMP-SUBBUILD\CMAKEFILES\36E84B084D3D0344F6F487A4AC976EA4\ASSIMP-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-subbuild/assimp-populate-prefix/tmp/assimp-populate-mkdirs.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-subbuild/assimp-populate-prefix/src/assimp-populate-stamp/Debug/assimp-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ZAYAN\DOWNLOADS\OPENGLPROJECT\BUILD\_DEPS\ASSIMP-SUBBUILD\CMAKEFILES\36E84B084D3D0344F6F487A4AC976EA4\ASSIMP-POPULATE-DOWNLOAD.RULE
+setlocal
+cd C:\Users\zayan\Downloads\OpenGLProject\build\_deps
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-subbuild/assimp-populate-prefix/tmp/assimp-populate-gitclone.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-subbuild/assimp-populate-prefix/src/assimp-populate-stamp/Debug/assimp-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ZAYAN\DOWNLOADS\OPENGLPROJECT\BUILD\_DEPS\ASSIMP-SUBBUILD\CMAKEFILES\36E84B084D3D0344F6F487A4AC976EA4\ASSIMP-POPULATE-UPDATE.RULE
+setlocal
+cd C:\Users\zayan\Downloads\OpenGLProject\build\_deps\assimp-src
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-subbuild/assimp-populate-prefix/tmp/assimp-populate-gitupdate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ZAYAN\DOWNLOADS\OPENGLPROJECT\BUILD\_DEPS\ASSIMP-SUBBUILD\CMAKEFILES\36E84B084D3D0344F6F487A4AC976EA4\ASSIMP-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-subbuild/assimp-populate-prefix/src/assimp-populate-stamp/Debug/assimp-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ZAYAN\DOWNLOADS\OPENGLPROJECT\BUILD\_DEPS\ASSIMP-SUBBUILD\CMAKEFILES\36E84B084D3D0344F6F487A4AC976EA4\ASSIMP-POPULATE-CONFIGURE.RULE
+setlocal
+cd C:\Users\zayan\Downloads\OpenGLProject\build\_deps\assimp-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-subbuild/assimp-populate-prefix/src/assimp-populate-stamp/Debug/assimp-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ZAYAN\DOWNLOADS\OPENGLPROJECT\BUILD\_DEPS\ASSIMP-SUBBUILD\CMAKEFILES\36E84B084D3D0344F6F487A4AC976EA4\ASSIMP-POPULATE-BUILD.RULE
+setlocal
+cd C:\Users\zayan\Downloads\OpenGLProject\build\_deps\assimp-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-subbuild/assimp-populate-prefix/src/assimp-populate-stamp/Debug/assimp-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ZAYAN\DOWNLOADS\OPENGLPROJECT\BUILD\_DEPS\ASSIMP-SUBBUILD\CMAKEFILES\36E84B084D3D0344F6F487A4AC976EA4\ASSIMP-POPULATE-INSTALL.RULE
+setlocal
+cd C:\Users\zayan\Downloads\OpenGLProject\build\_deps\assimp-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-subbuild/assimp-populate-prefix/src/assimp-populate-stamp/Debug/assimp-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ZAYAN\DOWNLOADS\OPENGLPROJECT\BUILD\_DEPS\ASSIMP-SUBBUILD\CMAKEFILES\36E84B084D3D0344F6F487A4AC976EA4\ASSIMP-POPULATE-TEST.RULE
+setlocal
+cd C:\Users\zayan\Downloads\OpenGLProject\build\_deps\assimp-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-subbuild/assimp-populate-prefix/src/assimp-populate-stamp/Debug/assimp-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ZAYAN\DOWNLOADS\OPENGLPROJECT\BUILD\_DEPS\ASSIMP-SUBBUILD\CMAKEFILES\C5EF275ACB33E6B0A837DE6AF89D3C7A\ASSIMP-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-subbuild/CMakeFiles/Debug
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-subbuild/CMakeFiles/Debug/assimp-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-subbuild/assimp-populate-prefix/src/assimp-populate-stamp/Debug/assimp-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ZAYAN\DOWNLOADS\OPENGLPROJECT\BUILD\_DEPS\ASSIMP-SUBBUILD\CMAKEFILES\777B3E26E16B6492170348636F46FEBC\ASSIMP-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ZAYAN\DOWNLOADS\OPENGLPROJECT\BUILD\_DEPS\ASSIMP-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-subbuild -BC:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-subbuild --check-stamp-file C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

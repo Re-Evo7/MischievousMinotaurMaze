@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-subbuild/CMakeFiles/assimp-populate"
+		},
+		{
+			"file" : "C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-subbuild/CMakeFiles/777b3e26e16b6492170348636f46febc/assimp-populate.rule"
+		},
+		{
+			"file" : "C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-subbuild/CMakeFiles/c5ef275acb33e6b0a837de6af89d3c7a/assimp-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-subbuild/CMakeFiles/36e84b084d3d0344f6f487a4ac976ea4/assimp-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-subbuild/CMakeFiles/36e84b084d3d0344f6f487a4ac976ea4/assimp-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-subbuild/CMakeFiles/36e84b084d3d0344f6f487a4ac976ea4/assimp-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-subbuild/CMakeFiles/36e84b084d3d0344f6f487a4ac976ea4/assimp-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-subbuild/CMakeFiles/36e84b084d3d0344f6f487a4ac976ea4/assimp-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-subbuild/CMakeFiles/36e84b084d3d0344f6f487a4ac976ea4/assimp-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-subbuild/CMakeFiles/36e84b084d3d0344f6f487a4ac976ea4/assimp-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-subbuild/CMakeFiles/36e84b084d3d0344f6f487a4ac976ea4/assimp-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"assimp-populate"
+		],
+		"name" : "assimp-populate"
+	}
+}

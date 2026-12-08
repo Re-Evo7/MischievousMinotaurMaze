@@ -1,0 +1,16 @@
+# CMake generation dependency list for this directory.
+C:/Program Files/CMake/share/cmake-4.4/Modules/BasicConfigVersion-SameMajorVersion.cmake.in
+C:/Program Files/CMake/share/cmake-4.4/Modules/CMakePackageConfigHelpers.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CheckFunctionExists.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CheckIncludeFile.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CheckIncludeFileCXX.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CheckTypeSize.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CheckCommon.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/WriteBasicConfigVersionFile.cmake
+C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-src/CMakeLists.txt
+C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-src/assimp.pc.in
+C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-src/cmake-modules/FindPkgMacros.cmake
+C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-src/cmake-modules/PrecompiledHeader.cmake
+C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-src/cmake-modules/assimp-plain-config.cmake.in
+C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-src/include/assimp/config.h.in
+C:/Users/zayan/Downloads/OpenGLProject/build/_deps/assimp-src/include/assimp/revision.h.in

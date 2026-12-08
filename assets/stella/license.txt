@@ -1,0 +1,8 @@
+Model Information:
+* title:	Stella
+* source:	https://sketchfab.com/3d-models/stella-cc905dc8465c45e1a16eeb20cd89a526
+* author:	ooyam (https://sketchfab.com/ooyam)
+
+Model License:
+* license type:	SKETCHFAB Standard (https://sketchfab.com/licenses)
+* requirements:	Under basic restrictions, use worldwide, on all types of media, commercially or not, and in all types of derivative works

@@ -1,0 +1,57 @@
+{
+	"backtrace" : 0,
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : 
+		[
+			"build/_deps/assimp-src/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 11
+	},
+	"dependencies" : 
+	[
+		{
+			"id" : "assimp::@b1ea6f5c2178ebc90389"
+		},
+		{
+			"id" : "zlibstatic::@7fd99959cf8fe87d223a"
+		},
+		{
+			"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df"
+		}
+	],
+	"folder" : 
+	{
+		"name" : "CMakePredefinedTargets"
+	},
+	"id" : "ALL_BUILD::@ca610b3f87d797c23346",
+	"isGeneratorProvided" : true,
+	"name" : "ALL_BUILD",
+	"orderDependencies" : 
+	[
+		{
+			"id" : "assimp::@b1ea6f5c2178ebc90389"
+		},
+		{
+			"id" : "zlibstatic::@7fd99959cf8fe87d223a"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "_deps/assimp-build",
+		"source" : "build/_deps/assimp-src"
+	},
+	"sources" : [],
+	"type" : "UTILITY"
+}

@@ -1,0 +1,162 @@
+^C:\USERS\ZAYAN\DOWNLOADS\OPENGLPROJECT\BUILD\_DEPS\STB-SUBBUILD\CMAKEFILES\7E37575948FC00DA888036AF8A2A7CEE\STB-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/stb-populate-prefix/tmp/stb-populate-mkdirs.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/stb-populate-prefix/src/stb-populate-stamp/Debug/stb-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ZAYAN\DOWNLOADS\OPENGLPROJECT\BUILD\_DEPS\STB-SUBBUILD\CMAKEFILES\7E37575948FC00DA888036AF8A2A7CEE\STB-POPULATE-DOWNLOAD.RULE
+setlocal
+cd C:\Users\zayan\Downloads\OpenGLProject\build\_deps
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/stb-populate-prefix/src/stb-populate-stamp/download-stb-populate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/stb-populate-prefix/src/stb-populate-stamp/verify-stb-populate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/stb-populate-prefix/src/stb-populate-stamp/Debug/stb-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ZAYAN\DOWNLOADS\OPENGLPROJECT\BUILD\_DEPS\STB-SUBBUILD\CMAKEFILES\7E37575948FC00DA888036AF8A2A7CEE\STB-POPULATE-UPDATE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/stb-populate-prefix/src/stb-populate-stamp/Debug/stb-populate-update
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ZAYAN\DOWNLOADS\OPENGLPROJECT\BUILD\_DEPS\STB-SUBBUILD\CMAKEFILES\7E37575948FC00DA888036AF8A2A7CEE\STB-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/stb-populate-prefix/src/stb-populate-stamp/Debug/stb-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ZAYAN\DOWNLOADS\OPENGLPROJECT\BUILD\_DEPS\STB-SUBBUILD\CMAKEFILES\7E37575948FC00DA888036AF8A2A7CEE\STB-POPULATE-COPYFILE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/stb-populate-prefix/src/stb_image.h C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-src
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/stb-populate-prefix/src/stb-populate-stamp/Debug/stb-populate-copyfile
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ZAYAN\DOWNLOADS\OPENGLPROJECT\BUILD\_DEPS\STB-SUBBUILD\CMAKEFILES\7E37575948FC00DA888036AF8A2A7CEE\STB-POPULATE-CONFIGURE.RULE
+setlocal
+cd C:\Users\zayan\Downloads\OpenGLProject\build\_deps\stb-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/stb-populate-prefix/src/stb-populate-stamp/Debug/stb-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ZAYAN\DOWNLOADS\OPENGLPROJECT\BUILD\_DEPS\STB-SUBBUILD\CMAKEFILES\7E37575948FC00DA888036AF8A2A7CEE\STB-POPULATE-BUILD.RULE
+setlocal
+cd C:\Users\zayan\Downloads\OpenGLProject\build\_deps\stb-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/stb-populate-prefix/src/stb-populate-stamp/Debug/stb-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ZAYAN\DOWNLOADS\OPENGLPROJECT\BUILD\_DEPS\STB-SUBBUILD\CMAKEFILES\7E37575948FC00DA888036AF8A2A7CEE\STB-POPULATE-INSTALL.RULE
+setlocal
+cd C:\Users\zayan\Downloads\OpenGLProject\build\_deps\stb-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/stb-populate-prefix/src/stb-populate-stamp/Debug/stb-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ZAYAN\DOWNLOADS\OPENGLPROJECT\BUILD\_DEPS\STB-SUBBUILD\CMAKEFILES\7E37575948FC00DA888036AF8A2A7CEE\STB-POPULATE-TEST.RULE
+setlocal
+cd C:\Users\zayan\Downloads\OpenGLProject\build\_deps\stb-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/stb-populate-prefix/src/stb-populate-stamp/Debug/stb-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ZAYAN\DOWNLOADS\OPENGLPROJECT\BUILD\_DEPS\STB-SUBBUILD\CMAKEFILES\B595D11AEDB454C81761512F2A731B46\STB-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/CMakeFiles/Debug
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/CMakeFiles/Debug/stb-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/stb-populate-prefix/src/stb-populate-stamp/Debug/stb-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ZAYAN\DOWNLOADS\OPENGLPROJECT\BUILD\_DEPS\STB-SUBBUILD\CMAKEFILES\426A11C71BF59422947B3FD19987ECEF\STB-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ZAYAN\DOWNLOADS\OPENGLPROJECT\BUILD\_DEPS\STB-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild -BC:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild --check-stamp-file C:/Users/zayan/Downloads/OpenGLProject/build/_deps/stb-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

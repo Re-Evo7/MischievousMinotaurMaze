@@ -1,0 +1,10 @@
+^C:\USERS\ZAYAN\DOWNLOADS\OPENGLPROJECT\BUILD\CMAKEFILES\80D10ACFE56DF8A9E85A3C8A8DADC920\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/zayan/Downloads/OpenGLProject -BC:/Users/zayan/Downloads/OpenGLProject/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/zayan/Downloads/OpenGLProject/build/MinotaurMaze.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
